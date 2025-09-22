@@ -1,0 +1,98 @@
+:root {
+    --cinza: #f7f7f7;
+    --cinza-escuro: #c6c6c6;
+    --vermelho: #ee2211;
+}
+
+.box-maior {
+    display: grid;
+    grid-template-columns:1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    justify-content: center;
+    padding: 20px;
+    margin: 100px 200px;
+}
+
+.textob4 {
+    text-align: left;
+    justify-self: center;
+    align-self: center;
+    padding: 20px;
+    max-width: 280px;
+}
+
+
+.b1 {
+    background-color: white;
+    text-align: right;
+}
+
+.b2 {
+    
+}
+
+.b3 {
+    position: relative;
+    left: 325px;
+    display: flex;
+    text-align: right;
+    align-items: center;
+}
+
+.b4 {
+  background-color: white;
+  
+}
+
+
+
+.links{
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+    flex-grow: 1;
+}
+
+h1 {
+    display: flex;
+    padding: 50px;
+    justify-content: center;
+}
+
+/*Estilos Gerais*/
+img {
+  max-width: 100%;
+  height: auto;
+  display: flex;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--cinza);
+    font-size: 20px;
+}
+
+a {
+    text-decoration: none;
+    padding: 20px;
+    color: black;
+}
+
+p {
+    size: 20px;
+}
+
+.redirect{
+    background: white;
+    size: 20px;
+}
+
+.vantagens {
+    font-size: 64px;
+    color: var(--cinza-escuro);
+}
+
+.botao{
+    background-color: var(--vermelho);
+    color: white;
+}
